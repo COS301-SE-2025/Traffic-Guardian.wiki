@@ -120,7 +120,7 @@ Shaylin combines technical excellence with proven leadership skills, including m
 
 Lonwabo is our frontend virtuoso, specializing in creating intuitive, responsive interfaces that make complex traffic data accessible to operators. His passion for interaction design ensures Traffic Guardian delivers an exceptional user experience.
 
-### 🚀 Core Expertise
+### Core Expertise
 - **Frontend Development** - Modern React applications and responsive design
 - **UI/UX Design** - User-centered design and interface optimization
 - **Rapid Prototyping** - Quick iteration and feedback integration
