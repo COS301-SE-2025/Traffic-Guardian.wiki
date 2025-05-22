@@ -48,7 +48,7 @@ Traffic Guardian is a revolutionary real-time traffic incident detection and rep
 - **[Security & Compliance](Security-Compliance)** - POPI compliance and data protection
 
 ### Team & Development
-- **[Team Quantum Quenchers](Team-Profiles)** - Meet our development team
+- **[Team Quantum Quenchers](Team‐Profiles)** - Meet our development team
 - **[Development Workflow](Development-Workflow)** - Agile methodology and CI/CD
 - **[API Documentation](API-Documentation)** - RESTful endpoints and integration
 - **[Testing Strategy](Testing-Strategy)** - Quality assurance approach
