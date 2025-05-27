@@ -25,19 +25,7 @@ Traffic Guardian is a revolutionary real-time traffic incident detection and rep
 ---
 
 ## System Architecture
-┌─────────────────┐    ┌──────────────────┐    ┌─────────────────┐
-│   Traffic       │    │    AWS Cloud    │    │   Dashboard     │
-│   Cameras       │────│   Infrastructure │────│   Interface     │
-│                 │    │                  │    │                 │
-└─────────────────┘    └──────────────────┘    └─────────────────┘
-         │                       │                       │
-         │              ┌────────▼────────┐             │
-         │              │  AI/ML Models   │             │
-         │              │  • TensorFlow   │             │
-         └──────────────│  • OpenCV       │─────────────┘
-                        │  • Classification│
-                        └─────────────────┘
----
+In ReadMe
 
 ## Quick Navigation
 
