@@ -25,7 +25,7 @@ Traffic Guardian is a revolutionary real-time traffic incident detection and rep
 ---
 
 ## System Architecture
-In ReadMe
+[In ReadMe](https://github.com/COS301-SE-2025/Traffic-Guardian#)
 
 ## Quick Navigation
 
