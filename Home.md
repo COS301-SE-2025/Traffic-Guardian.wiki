@@ -11,7 +11,7 @@
 ---
 
 ## Project Overview
-
+.
 Traffic Guardian is a revolutionary real-time traffic incident detection and reporting system designed to enhance road safety and operational efficiency across Gauteng's high-volume highways. Using advanced computer vision and AI, our system transforms passive camera networks into intelligent monitoring tools that automatically detect, classify, and respond to traffic incidents.
 
 ### Key Features
