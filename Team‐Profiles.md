@@ -31,6 +31,7 @@ Nicholas is our technical backbone, bringing exceptional full-stack development 
 | HTML/CSS |
 | JavaScript/TypeScript |
 | Docker |
+| Yaml |
 
 ### Key Contributions
 - System architecture design and implementation
