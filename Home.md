@@ -19,7 +19,7 @@ Traffic Guardian is a revolutionary real-time traffic incident detection and rep
 - **Real-time AI Incident Detection** - Automatic detection of accidents, congestion, and road hazards
 - **Intelligent Severity Classification** - 5-level severity scoring for optimal resource allocation
 - **Automated Report Generation** - Comprehensive incident documentation with zero manual effort
-- **Digital Twin Visualization** - Interactive 3D highway network representation
+- **Digital Twin Visualization** - Interactive 2D highway network representation
 - **Geospatial Mapping** - Precise incident location tracking and historical analysis
 - **Real-time Notifications** - Instant alerts to traffic control operators
 
