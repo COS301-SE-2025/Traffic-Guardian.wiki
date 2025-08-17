@@ -6,7 +6,6 @@
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-Computer%20Vision-blue.svg)](https://tensorflow.org/)
 [![React](https://img.shields.io/badge/React-Frontend-61DAFB.svg)](https://reactjs.org/)
 [![Python](https://img.shields.io/badge/Python-Backend-3776AB.svg)](https://python.org/)
-[![CI/CD Pipeline](https://github.com/NicholasDobson/CapstoneCICD/actions/workflows/CICD.yml/badge.svg)]
 <a href="https://github.com/COS301-SE-2025/Traffic-Guardian/actions/workflows/CICD.yml">
     <img src="https://github.com/COS301-SE-2025/Traffic-Guardian/actions/workflows/CICD.yml/badge.svg" alt="CI/CD Pipeline">
   </a>
