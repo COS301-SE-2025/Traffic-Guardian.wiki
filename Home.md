@@ -9,7 +9,7 @@
 <a href="https://github.com/COS301-SE-2025/Traffic-Guardian/actions/workflows/CICD.yml">
     <img src="https://github.com/COS301-SE-2025/Traffic-Guardian/actions/workflows/CICD.yml/badge.svg" alt="CI/CD Pipeline">
   </a>
-![GitHub commit activity](https://img.shields.io/github/commit-activity/m/COS301-SE-2025/Traffic-Guardian/Dev)
+![GitHub commit activity](https://img.shields.io/github/commit-activity/m/COS301-SE-2025/Traffic-Guardian)
 ---
 
 ## Project Overview
@@ -64,8 +64,8 @@ Traffic Guardian is a revolutionary real-time traffic incident detection and rep
 | **Preparation** | ✅ Complete | 100% |
 | **Basic Detection** | ✅ Complete | 100% |
 | **Enhanced Classification** | ✅ On Going | 100% |
-| **Geolocation Integration** | ⏳ Planned | 20% |
-| **Production Readiness** | ⏳ Planned | 0% |
+| **Geolocation Integration** | ⏳ Planned | 90% |
+| **Production Readiness** | ⏳ Planned | 70% |
 
 ---
 
@@ -113,4 +113,4 @@ This project is developed as part of the COS301 Capstone Project at the Universi
 
 ---
 
-*Last updated: June 25, 2025*
+*Last updated: 17 August, 2025*
