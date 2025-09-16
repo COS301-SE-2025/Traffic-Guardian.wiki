@@ -15,7 +15,7 @@ We are five passionate Computer Science students from the University of Pretoria
 
 *Student Number: u23671964*
 
-Nicholas is our technical backbone, bringing exceptional full-stack development skills and DevOps expertise to the Traffic Guardian project. His commitment to quality and attention to detail ensure that every component of our system meets the highest standards.
+Nicholas is our technical backbone, bringing exceptional full-stack development skills, database and DevOps expertise to the Traffic Guardian project. His commitment to quality and attention to detail ensure that every component of our system meets the highest standards.
 
 ### Core Expertise
 - **Full-Stack Development** - Seamless integration between frontend and backend systems
@@ -27,17 +27,18 @@ Nicholas is our technical backbone, bringing exceptional full-stack development 
 | Language/Framework |
 |-------------------|
 | Java/C++ |
-| SQL |
+| SQL/Postgres |
 | HTML/CSS |
 | JavaScript/TypeScript |
-| Docker |
+| AWS |
 | Yaml |
 
 ### Key Contributions
 - System architecture design and implementation
 - CI/CD pipeline setup and automation
-- Database optimization and performance tuning
+- Database management, optimization and performance tuning
 - Quality assurance and testing frameworks
+- AI model incident classification
 
 **Connect with Nicholas:**
 - 🐙 GitHub: [NicholasDobson](https://github.com/NicholasDobson)
