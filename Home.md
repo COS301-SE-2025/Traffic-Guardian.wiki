@@ -91,7 +91,7 @@ Traffic Guardian is a revolutionary real-time traffic incident detection and rep
 - 📧 Email: [quantumquenchers@gmail.com](mailto:quantumquenchers@gmail.com)
 - 🎓 Institution: University of Pretoria
 - 📚 Course: COS301 - Capstone Project
-- 🌐 Website: [https://shaylingovender.github.io/Capstone/](https://shaylingovender.github.io/Capstone/)
+- 🌐 Website: [https://trafficguardian.co.za/](https://trafficguardian.co.za/)
 
 ---
 
